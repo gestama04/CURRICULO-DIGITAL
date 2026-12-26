@@ -12,8 +12,8 @@ I am a Software Engineer based in Portugal, focused on React Native, TypeScript,
 
 The portfolio presents:
 
-- Two corporate websites designed, built, deployed, and maintained independently
-- Six multilingual production platforms supported across European projects
+- Corporate websites built from scratch (HTML5/CSS3/Bootstrap prototypes delivered with custom HTML/CSS in Wix)
+- Five multilingual HTML/CSS/JS production platforms operated across European projects (including OPEN STAGE, MedEduSynth, TwinRehab, PondiFarm, and Digital Twin Campus)
 - VitaStreak, a published Android application available on Google Play
 - MindGuess, a tested TypeScript application with 75 automated tests
 - My Inventory, a final-year project awarded 17/20
@@ -58,10 +58,10 @@ Final-year mobile inventory application using Firebase and Google Gemini for ima
 
 **EUC Inovação Portugal · Remote · November 2025 – Present**
 
-- Designed, built, deployed, and maintained two corporate websites from scratch
-- Supported six multilingual production platforms across European projects
-- Contributed React Native and TypeScript interfaces, REST API integrations, and PostgreSQL-backed workflows
-- Managed releases and infrastructure across domains and subdomains, including DNS, HTTPS/SSL, Apache, cPanel, cache/CDN purging, and troubleshooting
+- Contributed to a React Native and TypeScript healthcare application (IRHIS) in a distributed team using Git and Jira (Figma-based Profile & Settings screens, persistent dark mode, 2FA fixes, safe-area handling, and multi-step patient onboarding)
+- Engineered secure frontend-to-Azure REST API ingestion for TwinRehab Lab (deterministic JSON serialization, Web Crypto SHA-256 hashing, in-memory key handling), exporting 90 synthetic digital twins validated as 180 error-free HL7 FHIR R4 artifacts
+- Built corporate websites from scratch (prototyped in HTML5/CSS3/JS/Bootstrap and delivered in Wix with custom HTML/CSS embeds) while operating 5 multilingual HTML/CSS/JS production platforms (OPEN STAGE, MedEduSynth, TwinRehab, PondiFarm, Digital Twin Campus)
+- Managed domains, DNS/CNAME routing to Azure API Management, .pfx TLS/SSL certificates, Apache/.htaccess, cPanel deployments, cookieless Umami analytics with UTM funnel tracking, Formspree PDF uploads, Stripe test checkouts, and SEO/hreflang
 
 ## Technical Focus
 
@@ -77,12 +77,9 @@ Final-year mobile inventory application using Firebase and Google Gemini for ima
 - **Cisco Networking Academy:** Junior Cybersecurity Analyst; Network Technician Career Path (2025)
 - **Recode & CDI Portugal:** Front-End Development — HTML, CSS, JS & Bootstrap; Web Servers — IIS, Apache & Nginx (2025)
 
-## CV Downloads
+## CV Download
 
-| Language | ATS-friendly | Classic layout |
-| --- | --- | --- |
-| English | [Download PDF](assets/docs/CV_Bernardo_Silva_English_ATS.pdf) | [Download PDF](assets/docs/CV_Bernardo_Silva_English.pdf) |
-| Portuguese | [Download PDF](assets/docs/CV_Bernardo_Silva_Portuguese_ATS.pdf) | [Download PDF](assets/docs/CV_Bernardo_Silva_Portugu%C3%AAs.pdf) |
+- [Download CV (English, PDF)](assets/docs/CV_Bernardo_Silva_English.pdf)
 
 ## Portfolio Structure
 
