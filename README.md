@@ -54,14 +54,14 @@ Final-year mobile inventory application using Firebase and Google Gemini for ima
 
 ## Professional Experience
 
-### Software Engineer
+### Software Engineer | EUC Inovação Portugal
+*Remote · November 2025 – Present*
 
-**EUC Inovação Portugal · Remote · November 2025 – Present**
-
-- Contributed to a React Native and TypeScript healthcare application (IRHIS) in a distributed team using Git and Jira (Figma-based Profile & Settings screens, persistent dark mode, 2FA fixes, safe-area handling, and multi-step patient onboarding)
-- Engineered secure frontend-to-Azure REST API ingestion for TwinRehab Lab (deterministic JSON serialization, Web Crypto SHA-256 hashing, in-memory key handling), exporting 90 synthetic digital twins validated as 180 error-free HL7 FHIR R4 artifacts
-- Built corporate websites from scratch (prototyped in HTML5/CSS3/JS/Bootstrap and delivered in Wix with custom HTML/CSS embeds) while operating 5 multilingual HTML/CSS/JS production platforms (OPEN STAGE, MedEduSynth, TwinRehab, PondiFarm, Digital Twin Campus)
-- Managed domains, DNS/CNAME routing to Azure API Management, .pfx TLS/SSL certificates, Apache/.htaccess, cPanel deployments, cookieless Umami analytics with UTM funnel tracking, Formspree PDF uploads, Stripe test checkouts, and SEO/hreflang
+- **Healthcare Mobile App (IRHIS — React Native & TypeScript):** Delivered Figma-aligned post-login UI and role-based Profile & Settings flows for Patients and Doctors in a distributed team (Git, Jira), implementing persistent dark mode, 2FA state fixes, cross-device safe-area layouts, and a 4-step patient onboarding wizard (token validation, consent, legal basis, password creation) with consistent backend error-code handling.
+- **TwinRehab Lab ↔ Azure Integration (HL7 FHIR R4):** Advocated for and implemented a secure client-to-API ingestion workflow (deterministic JSON serialization, Web Crypto SHA-256 integrity hashing, and in-memory-only key handling) feeding an Azure Function + Azure SQL pipeline, successfully executing G1/G2 cohort ingestion (90/90 synthetic digital twins accepted on the first attempt, validated downstream as 180 error-free HL7 FHIR R4 artifacts).
+- **Cloud Networking, Security & Governance:** Configured DNS/CNAME routing from custom domains to Azure API Management (`api.twinrehab.care`), generated and delivered `.pfx` TLS/SSL certificates to cover an Azure Managed Certificate outage, enforced HTTPS/301 and cache/SEO rules via Apache `.htaccess` across Linux/cPanel hosts, and audited/managed access governance for the company's GitHub organization.
+- **Multilingual Web Platforms & Frontend Engineering:** Built and maintained 3 corporate websites (prototyped in HTML5/CSS3/Bootstrap/JS and delivered with custom HTML/CSS/JS embeds in Wix) and operated 5 multilingual production web platforms (**OPEN STAGE**, **MedEduSynth**, **TwinRehab**, **PondiFarm**, **Digital Twin Campus**)—refactoring bloated Base64 assets, fixing mobile/dark-mode regressions and JavaScript state bugs, and verifying releases with SHA-256 checksums.
+- **Forms, Analytics & Payment Integrations:** Implemented conditional PDF CV upload validation and dynamic character counters across 5 locales, integrated GDPR-compliant cookieless Umami funnel analytics with automatic UTM capture into Formspree Professional (bilingual autoresponses), configured Stripe sandbox checkout links, and authored technical feasibility and compliance roadmaps across 10+ web assets.
 
 ## Technical Focus
 
