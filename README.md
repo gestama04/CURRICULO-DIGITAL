@@ -12,7 +12,7 @@ I am a Software Engineer based in Portugal, focused on Full-Stack TypeScript, Re
 
 The portfolio presents:
 
-- **Outlier**, a live bilingual daily & real-time multiplayer web game and PWA (Next.js, Fastify, Socket.IO, PostgreSQL, Redis, and 150 automated tests in CI)
+- **Outlier**, a live bilingual daily & real-time multiplayer web game and PWA (Next.js, Fastify, Socket.IO, PostgreSQL, Redis, and 160 automated tests in CI)
 - **VitaStreak**, a published Android application available on Google Play
 - **MindGuess**, a tested TypeScript application with 75 automated tests
 - **My Inventory**, a final-year mobile project awarded 17/20
@@ -27,7 +27,7 @@ Live bilingual (PT/EN) daily and real-time multiplayer “beat the crowd” web 
 
 **Stack:** Next.js 15, React 19, TypeScript, Tailwind CSS, Fastify 5, Socket.IO, PostgreSQL (Neon), Drizzle ORM, Redis (Upstash), Zod, Groq & Gemini APIs, Vitest, Playwright, Turborepo, GitHub Actions, Vercel, and Render.
 
-- 148 Vitest unit/integration tests + 2 Playwright E2E suites running in GitHub Actions (PostgreSQL 17 & Redis 7)
+- 158 Vitest unit/integration tests + 2 Playwright E2E suites running in GitHub Actions (PostgreSQL 17 & Redis 7)
 - [Play Live](https://outlier-lac.vercel.app)
 - [Source repository](https://github.com/gestama04/outlier)
 - [Architecture ADRs](https://github.com/gestama04/outlier/tree/main/docs/adr)
@@ -126,7 +126,7 @@ CURRICULO-DIGITAL/
 No package installation or build process is required.
 
 ```bash
-git clone [https://github.com/gestama04/CURRICULO-DIGITAL.git](https://github.com/gestama04/CURRICULO-DIGITAL.git)
+git clone https://github.com/gestama04/CURRICULO-DIGITAL.git
 cd CURRICULO-DIGITAL
 ```
 
